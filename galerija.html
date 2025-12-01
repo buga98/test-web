@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerija | 3D Design Studio</title>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="gallery-page">
+  <header>
+  <div class="logo-container">
+    <a href="index.html" class="logo-link">
+      <img src="img/3dstudiotransparent-bijela.png" alt="3D Studio Logo" class="logo">
+      <span class="logo-text">Studio</span>
+      <span class="logo-highlight">3D</span>
+    </a>
+
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <nav class="navbar">
+    <a href="index.html">Početna</a>
+    <a href="projekti.php">Projekti</a>
+    <a href="onama.html">O nama</a>
+    <a href="usluge.html">Usluge</a>
+    <a href="kontakt.html">Kontakt</a>
+  </nav>
+</header>
+
+<main>
+    <section class="hero1">
+        <div class="hero1-overlay" data-aos="fade-up">
+            <h1><span id="gallery-title" class="accent-line">Galerija</span> Interijera</h1>
+        </div>
+    </section>
+
+    <section class="projects">
+        <div id="gallery-container" class="gallery">
+            </div>
+        <p style="text-align: center; margin-top: 40px;" data-aos="fade-up">Ako se ne prikazuju slike, provjerite URL parametar (?sekcija=...) i postavke u script.js</p>
+    </section>
+</main>
+
+<div id="lightbox" class="lightbox">
+    <img id="lightbox-img" src="" alt="">
+</div>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-section">
+            <h3>Brze Poveznice</h3>
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="projekti.php">Projekti</a></li>
+                <li><a href="onama.html">O nama</a></li>
+                <li><a href="usluge.html">Usluge</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Kontakt</h3>
+            <p>Tel: 0911231234</p>
+            <p>Email: lana@gmail.com</p>
+        </div>
+        <div class="footer-section">
+            <h3>Posjetite nas!</h3>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; Studio 3D | Dizajn nije samo ono što vidite, već ono što osjećate u prostoru.</p>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
