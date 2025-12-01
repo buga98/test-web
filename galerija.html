@@ -12,7 +12,7 @@
   <header>
   <div class="logo-container">
     <a href="index.html" class="logo-link">
-      <img src="img/3dstudiotransparent-bijela.png" alt="3D Studio Logo" class="logo">
+      <img src="img/3dstudiotransparent.png" alt="3D Studio Logo" class="logo">
       <span class="logo-text">Studio</span>
       <span class="logo-highlight">3D</span>
     </a>
@@ -34,16 +34,17 @@
 </header>
 
 <main>
-    <section class="hero1">
-        <div class="hero1-overlay" data-aos="fade-up">
-            <h1><span id="gallery-title" class="accent-line">Galerija</span> Interijera</h1>
+    <section class="hero1" style="background-image: url('img/hero.jpg');">
+        <div class="hero1-overlay">
+            <h1 id="gallery-title" data-aos="fade-up">GALERIJA PROSTORA</h1>
+            <p data-aos="fade-up" data-aos-delay="200">Pregled kategorija interijera.</p>
         </div>
     </section>
 
-    <section class="projects">
+    <section class="gallery-content">
         <div id="gallery-container" class="gallery">
-            </div>
-        <p style="text-align: center; margin-top: 40px;" data-aos="fade-up">Ako se ne prikazuju slike, provjerite URL parametar (?sekcija=...) i postavke u script.js</p>
+            <p id="fallback-message" data-aos="fade-up">Ako se ne prikazuju slike, provjerite URL parametar (?sekcija=...) i postavke u script.js</p>
+        </div>
     </section>
 </main>
 
@@ -78,7 +79,7 @@
         </div>
     </div>
     <div class="footer-bottom">
-        <p>&copy; Studio 3D | Dizajn nije samo ono što vidite, već ono što osjećate u prostoru.</p>
+      <p>&copy; Studio 3D | Dizajn nije samo ono što vidite, već ono što osjećate u prostoru.</p>
     </div>
 </footer>
 

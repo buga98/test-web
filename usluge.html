@@ -12,7 +12,7 @@
 <header>
   <div class="logo-container">
     <a href="index.html" class="logo-link">
-      <img src="img/3dstudiotransparent-bijela.png" alt="3D Studio Logo" class="logo">
+      <img src="img/3dstudiotransparent.png" alt="3D Studio Logo" class="logo">
       <span class="logo-text">Studio</span>
       <span class="logo-highlight">3D</span>
     </a>
@@ -28,76 +28,93 @@
     <a href="index.html">Početna</a>
     <a href="projekti.php">Projekti</a>
     <a href="onama.html">O nama</a>
-    <a href="usluge.html" class="active">Usluge</a> 
+    <a href="usluge.html" class="active">Usluge</a>
     <a href="kontakt.html">Kontakt</a>
   </nav>
 </header>
 
-  <section class="hero1">
-    <div class="hero1-overlay" data-aos="fade-up">
-      <h1>Naše <span class="accent-line">Usluge</span></h1>
-    </div>
-  </section>
+<main>
+    <section class="hero1" style="background-image: url('img/hero.jpg');">
+        <div class="hero1-overlay">
+            <h1 data-aos="fade-up">DIZAJN KOJI NADMAŠUJE OČEKIVANJA</h1>
+            <p data-aos="fade-up" data-aos-delay="200">Nudimo cjelovita rješenja za dizajn interijera i 3D vizualizacije.</p>
+        </div>
+    </section>
 
- <section class="home-services">
-  <h2 class="section-title" data-aos="fade-up">Kompletan set usluga</h2>
-  <div class="card-container">
+    <section class="services-page-content">
+        <h2 class="section-title" data-aos="fade-up">Što nudimo?</h2>
 
-    <div class="card-modern" data-aos="fade-up" data-aos-delay="100">
-      <i class="fas fa-couch"></i>
-      <h3>Dizajn interijera</h3>
-      <p>Kreiramo luksuzne i funkcionalne interijere prilagođene vašem stilu i potrebama.</p>
-      <a href="usluge/dizajn-interijera.html" class="card-link">Detalji <i class="fas fa-arrow-right"></i></a>
-    </div>
+        <div class="service-detail" id="idejno" data-aos="fade-up">
+            <div class="service-icon"><i class="fas fa-drafting-compass"></i></div>
+            <div class="service-text">
+                <h3>Idejno rješenje i koncept</h3>
+                <p>Ovo je prva i ključna faza gdje kreiramo osnovni raspored prostora (layout), definiramo stil i paletu boja. Dobivate tlocrtni raspored namještaja, prijedloge zona i funkcionalnosti.</p>
+                <ul>
+                    <li><i class="fas fa-cogs"></i> Analiza prostora i potreba klijenta</li>
+                    <li><i class="fas fa-map-marked-alt"></i> Tlocrtni prijedlozi s rasporedom namještaja</li>
+                    <li><i class="fas fa-palette"></i> Definiranje stila, boja i materijala</li>
+                </ul>
+            </div>
+            <div class="service-image" data-aos="zoom-in" data-aos-delay="200">
+                <img src="img/slika3.jpg" alt="Idejno rješenje">
+            </div>
+        </div>
 
-    <div class="card-modern" data-aos="fade-up" data-aos-delay="200">
-      <i class="fas fa-cube"></i>
-      <h3>3D vizualizacije</h3>
-      <p>Pružamo fotorealistične prikaze vašeg prostora prije same realizacije, bez kompromisa na kvalitetu.</p>
-      <a href="usluge/3d-vizualizacije.html" class="card-link">Detalji <i class="fas fa-arrow-right"></i></a>
-    </div>
+        <div class="service-detail reverse" id="vizualizacija" data-aos="fade-up">
+            <div class="service-icon"><i class="fas fa-cube"></i></div>
+            <div class="service-text">
+                <h3>3D Vizualizacija i renderiranje</h3>
+                <p>Oživite svoj budući prostor uz fotorealistične 3D prikaze. Naši renderi vjerno dočaravaju atmosferu, svjetlost i teksture, omogućujući vam da donesete odluke s potpunom sigurnošću.</p>
+                <ul>
+                    <li><i class="fas fa-lightbulb"></i> Fotorealistični prikazi interijera i eksterijera</li>
+                    <li><i class="fas fa-mountain"></i> Različiti prikazi i kutevi snimanja</li>
+                    <li><i class="fas fa-truck"></i> Prikaz specifičnih komada namještaja i opreme</li>
+                </ul>
+            </div>
+            <div class="service-image" data-aos="zoom-in" data-aos-delay="200">
+                <img src="img/idejno-rj.jpg" alt="3D Vizualizacija">
+            </div>
+        </div>
 
-    <div class="card-modern" data-aos="fade-up" data-aos-delay="300">
-      <i class="fas fa-comments"></i>
-      <h3>Konzultacije</h3>
-      <p>Savjetujemo vas pri izboru boja, materijala i rasporeda prostora za optimalni rezultat.</p>
-      <a href="usluge/konzultacije-koncepti.html" class="card-link">Detalji <i class="fas fa-arrow-right"></i></a>
-    </div>
+        <div class="service-detail" id="izvedbeni" data-aos="fade-up">
+            <div class="service-icon"><i class="fas fa-tools"></i></div>
+            <div class="service-text">
+                <h3>Izvedbeni i tehnički nacrti</h3>
+                <p>Detaljan set nacrta potrebnih za izvođenje radova. Uključuje planove elektroinstalacija, vode, rasvjete, detalje zidnih obloga i izradu namještaja po mjeri. Neophodno za preciznu izvedbu.</p>
+                <ul>
+                    <li><i class="fas fa-plug"></i> Plan rasvjete i elektroinstalacija</li>
+                    <li><i class="fas fa-ruler-combined"></i> Tlocrti s kotama i pozicijama</li>
+                    <li><i class="fas fa-bed"></i> Detalji namještaja po mjeri (stolarska radionica)</li>
+                </ul>
+            </div>
+            <div class="service-image" data-aos="zoom-in" data-aos-delay="200">
+                <img src="img/projekt.jpg" alt="Izvedbeni projekt">
+            </div>
+        </div>
 
-    <div class="card-modern" data-aos="fade-up" data-aos-delay="400">
-      <i class="fas fa-lightbulb"></i>
-      <h3>Inovativna rješenja</h3>
-      <p>Primjena najnovijih trendova i tehnologija za kreiranje funkcionalnih i modernih prostora.</p>
-      <a href="usluge/inovativna-rjesenja.html" class="card-link">Detalji <i class="fas fa-arrow-right"></i></a>
-    </div>
+        <div class="service-detail reverse" id="konzultacije" data-aos="fade-up">
+            <div class="service-icon"><i class="fas fa-comments"></i></div>
+            <div class="service-text">
+                <h3>Stručne Konzultacije</h3>
+                <p>Ako imate vlastiti projekt i trebate samo stručno mišljenje, tu smo. Pružamo savjete o rasporedu, materijalima, bojama, rasvjeti ili odabiru namještaja. Sat vremena ciljanih savjeta može uštedjeti tjedne nedoumica.</p>
+                <ul>
+                    <li><i class="fas fa-calendar-check"></i> Savjetovanje o budžetu i rokovima</li>
+                    <li><i class="fas fa-search-dollar"></i> Pomoć pri odabiru dobavljača i izvođača</li>
+                    <li><i class="fas fa-magic"></i> Revizija postojećeg dizajna</li>
+                </ul>
+            </div>
+            <div class="service-image" data-aos="zoom-in" data-aos-delay="200">
+                <img src="img/konzultacije.jpg" alt="Konzultacije">
+            </div>
+        </div>
+    </section>
 
-    <div class="card-modern" data-aos="fade-up" data-aos-delay="500">
-      <i class="fas fa-pen-ruler"></i>
-      <h3>Planiranje prostora</h3>
-      <p>Detaljno planiranje rasporeda, rasvjete i materijala za optimalno iskustvo prostora.</p>
-      <a href="usluge/planiranje-prostora.html" class="card-link">Detalji <i class="fas fa-arrow-right"></i></a>
-    </div>
+    <section class="cta">
+        <h2>Spremni za svoj projekt?</h2>
+        <a href="kontakt.html" class="btn">Kontaktirajte nas</a>
+    </section>
 
-    <div class="card-modern" data-aos="fade-up" data-aos-delay="600">
-      <i class="fas fa-project-diagram"></i>
-      <h3>Render projekata</h3>
-      <p>Priprema vizualno impresivnih rendera za prezentacije, natječaje ili marketing.</p>
-      <a href="usluge/render-projekata.html" class="card-link">Detalji <i class="fas fa-arrow-right"></i></a>
-    </div>
-
-  </div>
-</section>
-
-
-  <section class="why-choose">
-    <h2 class="section-title" data-aos="fade-up">Zašto odabrati nas</h2>
-    <p data-aos="fade-up" data-aos-delay="100">Naš tim kombinira kreativnost, iskustvo i preciznost kako bi svaki projekt bio unikatan, funkcionalan i vizualno impresivan. Vaše zadovoljstvo i vrhunski rezultat naš su prioritet.</p>
-  </section>
-
-<section class="cta" data-aos="zoom-in">
-    <h2>Spremni za svoj projekt?</h2>
-    <a href="kontakt.html" class="btn" data-aos="fade-up" data-aos-delay="300">Kontaktirajte nas</a>
-</section>
+</main>
 
   <footer>
     <div class="footer-container">
@@ -132,22 +149,5 @@
   
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script src="script.js"></script>
-
-<script>
-  AOS.init({
-    duration: 800, // Trajanje animacije u milisekundama
-    once: true // Da se animacija pokrene samo jednom
-  });
-  
-  // Hamburger funkcionalnost (kao u originalu)
-  const hamburger = document.getElementById('hamburger');
-  const navbar = document.getElementById('navbar');
-
-  hamburger.addEventListener('click', () => {
-    hamburger.classList.toggle('active');
-    navbar.classList.toggle('show');
-  });
-</script>
-
 </body>
 </html>

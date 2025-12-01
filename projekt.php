@@ -23,11 +23,11 @@ $slike = glob("$path/*.{jpg,jpeg,png,gif}", GLOB_BRACE);
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<body>
+<body class="project-page">
 <header>
   <div class="logo-container">
     <a href="index.html" class="logo-link">
-      <img src="img/3dstudiotransparent-bijela.png" alt="3D Studio Logo" class="logo">
+      <img src="img/3dstudiotransparent.png" alt="3D Studio Logo" class="logo">
       <span class="logo-text">Studio</span>
       <span class="logo-highlight">3D</span>
     </a>
@@ -47,15 +47,18 @@ $slike = glob("$path/*.{jpg,jpeg,png,gif}", GLOB_BRACE);
 </header>
 
 <main>
-    <section class="hero1">
-        <div class="hero1-overlay" data-aos="fade-up">
-            <h1>Projekt: <span class="accent-line"><?= ucfirst(str_replace('-', ' ', $folder)) ?></span></h1>
+    <section class="hero1" style="background-image: url('img/hero.jpg');">
+        <div class="hero1-overlay">
+            <h1 data-aos="fade-up"><?= ucfirst(str_replace('-', ' ', $folder)) ?></h1>
+            <p data-aos="fade-up" data-aos-delay="200">Detaljan pregled izvedenog projekta.</p>
         </div>
     </section>
 
-    <section class="projects">
-        <div class="gallery">
-            <?php foreach ($slike as $index => $slika): ?>
+    <section class="project-detail-section">
+        <h2 class="section-title" data-aos="fade-up">Galerija</h2>
+        
+        <div class="gallery project-gallery container">
+            <?php foreach($slike as $index => $slika): ?>
                 <img src="<?= $slika ?>" alt="Galerija slika <?= $index+1 ?>" data-aos="zoom-in" data-aos-delay="<?= $index * 150 ?>">
             <?php endforeach; ?>
         </div>
@@ -100,5 +103,23 @@ $slike = glob("$path/*.{jpg,jpeg,png,gif}", GLOB_BRACE);
 
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script src="script.js"></script>
+
+<script>
+// Lightbox funkcionalnost
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+const galleryImgs = document.querySelectorAll('.project-gallery img');
+
+galleryImgs.forEach(img => {
+  img.addEventListener('click', () => {
+    lightbox.classList.add('visible');
+    lightboxImg.src = img.src;
+  });
+});
+
+lightbox.addEventListener('click', () => {
+  lightbox.classList.remove('visible');
+});
+</script>
 </body>
 </html>

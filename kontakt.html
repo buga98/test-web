@@ -12,7 +12,7 @@
 <header>
   <div class="logo-container">
     <a href="index.html" class="logo-link">
-      <img src="img/3dstudiotransparent-bijela.png" alt="3D Studio Logo" class="logo">
+      <img src="img/3dstudiotransparent.png" alt="3D Studio Logo" class="logo">
       <span class="logo-text">Studio</span>
       <span class="logo-highlight">3D</span>
     </a>
@@ -34,64 +34,45 @@
 </header>
 
 <main>
-    <section class="hero" style="height: 50vh;">
-        <div class="hero-overlay" data-aos="fade-up">
-            <h1>Kontaktirajte <span class="accent-line">Nas</span></h1>
-            <p style="font-size: 1.2rem;">Rado ćemo razmotriti Vašu ideju.</p>
-        </div>
-    </section>
+  <section class="hero1" style="background-image: url('img/hero.jpg');">
+      <div class="hero1-overlay">
+          <h1 data-aos="fade-up">KONTAKTIRAJTE NAS</h1>
+          <p data-aos="fade-up" data-aos-delay="200">Spremni smo poslušati vašu ideju. Javite nam se!</p>
+      </div>
+  </section>
+  
+  <section class="contact-section">
+    <h2 data-aos="fade-up">Pošaljite nam poruku</h2>
+    
+    <form action="#" method="POST" class="contact-form" data-aos="fade-up" data-aos-delay="200">
+      <div class="form-group">
+        <label for="name">Ime i Prezime</label>
+        <input type="text" id="name" name="name" placeholder="Vaše ime i prezime" required>
+      </div>
+      <div class="form-group">
+        <label for="email">E-mail adresa</label>
+        <input type="email" id="email" name="email" placeholder="Vaša e-mail adresa" required>
+      </div>
+      <div class="form-group full-width">
+        <label for="subject">Naslov poruke</label>
+        <input type="text" id="subject" name="subject" placeholder="Npr. Upit za 3D vizualizaciju" required>
+      </div>
+      <div class="form-group full-width">
+        <label for="message">Poruka</label>
+        <textarea id="message" name="message" placeholder="Vaša poruka" required></textarea>
+      </div>
+      <button type="submit"><i class="fas fa-paper-plane"></i> Pošalji</button>
+    </form>
 
-    <section class="contact">
-        <h2 class="section-title" data-aos="fade-up">Započnite suradnju</h2>
-        
-        <div class="contact-section">
-            
-            <div class="info" data-aos="fade-right" data-aos-delay="200">
-                <h2>Kontaktirajte nas direktno</h2>
-                <p><i class="fas fa-phone"></i> +385 99 123 4567</p>
-                <p><i class="fas fa-envelope"></i> info@3ddesignstudio.hr</p>
-                <p><i class="fas fa-map-marker-alt"></i> Koprivnica, Hrvatska</p>
-                
-                <h2 style="margin-top: 40px;">Povežite se s nama</h2>
-                <div class="social-icons" style="margin-top: 15px; text-align: left;">
-                    <a href="#" data-aos="fade-up" data-aos-delay="400"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#" data-aos="fade-up" data-aos-delay="500"><i class="fab fa-instagram"></i></a>
-                    <a href="#" data-aos="fade-up" data-aos-delay="600"><i class="fab fa-tiktok"></i></a>
-                </div>
-            </div>
-            
-            <form class="contact-form" action="send_mail.php" method="POST" data-aos="fade-left" data-aos-delay="200">
-                <div class="form-group">
-                    <label for="name">Ime i Prezime:</label>
-                    <input type="text" id="name" name="name" placeholder="Unesite Vaše ime" required>
-                    <i class="fas fa-user"></i>
-                </div>
-                
-                <div class="form-group">
-                    <label for="email">E-mail adresa:</label>
-                    <input type="email" id="email" name="email" placeholder="vasa.adresa@mail.hr" required>
-                    <i class="fas fa-envelope"></i>
-                </div>
 
-                <div class="form-group">
-                    <label for="subject">Naslov poruke:</label>
-                    <input type="text" id="subject" name="subject" placeholder="Npr. Upit za vizualizaciju interijera" required>
-                    <i class="fas fa-tag"></i>
-                </div>
-                
-                <div class="form-group">
-                    <label for="message">Poruka:</label>
-                    <textarea id="message" name="message" placeholder="Detaljno opišite svoj projekt..." required></textarea>
-                    <i class="fas fa-comment"></i>
-                </div>
-                
-                <button type="submit"><i class="fas fa-paper-plane"></i> Pošalji Upit</button>
-            </form>
-            
-        </div>
-    </section>
+    <div class="info">
+      <p><i class="fas fa-envelope"></i> info@3ddesignstudio.hr</p>
+      <p><i class="fas fa-phone"></i> +385 99 123 4567</p>
+      <p><i class="fas fa-map-marker-alt"></i> Koprivnica, Hrvatska</p>
+    </div>
+  </section>
+
 </main>
-
 
 <footer>
   <div class="footer-container">
@@ -133,16 +114,6 @@
         duration: 800,
         once: true 
     });
-
-    // Hamburger funkcionalnost
-    const hamburger = document.getElementById('hamburger');
-    const navbar = document.getElementById('navbar');
-
-    hamburger.addEventListener('click', () => {
-        hamburger.classList.toggle('active');
-        navbar.classList.toggle('show');
-    });
 </script>
-
 </body>
 </html>
